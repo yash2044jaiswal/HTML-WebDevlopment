@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>page</title>
+    <style>
+        body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(45deg, #ff6f61, #6a11cb, #2575fc);
+    background-size: 400% 400%;
+    animation: gradientAnimation 8s ease infinite;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    overflow:hidden;
+}
+.container{
+     text-align: center;
+     animation: fadeIn 2s ease-in-out;
+}
+.heading h1{
+    font-size:3rem;
+    margin-bottom: 20px
+}
+.interactive-circle {
+    margin: 20px auto;
+    width: 100px;
+    height: 100px;
+    background-color: #fff;
+    border-radius: 50%;
+    box-shadow: 0  0 20px rgba(255,255,255,0.5);
+    transition: transform 0.3s ease,box-shadow 0.3s ease;
+}
+.intractive-circle:hover {
+    transform: scale(1.2);
+     box-shadow:  0 0 50px rgba(255,255,255,0.8);
+}
+button{
+    background-color: #eb5548; 
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 20px;
+    transition: transform 0.2s ease, background-color 0.3s ease;
+
+}
+button:hover {
+transform: scale(1.1);
+background-color: #e20c0c;
+}
+.nav{
+    margin-top: 450px;
+}
+    </style>
+         
+</head>
+<body>
+     <div class="nav">
+        <div>
+            <nav>
+                <ul>
+                    <li><a href="#home">home</a></li>
+                    <li><a href="#about">about</a></li>
+                    <li><a href="#contact">contact</a></li>
+                    <li><a href="#singin">singin</a></li>
+                </ul>
+            </nav>
+        </div>
+     </div>
+   <div class="container">
+    <div class="heading">
+        <h1>welcome to my website</h1>
+    </div>
+   </div>
+   <div class="content">
+    <div>
+        <p>hello friends thanks you for coming my web page</p>
+        <div class="intractive-circle"></div>
+        <button id="action button">click Me!</button>
+        <p id="message" style="display:none;">you clicked the button!</p>
+    </div>
+   </div>
+</body>
+</html>
